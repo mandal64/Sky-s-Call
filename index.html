@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sky’s Call — Windows Parkour Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <div class="sky-bg" id="skyBg" aria-hidden="true">
+    <img src="assets/sky-bg.jpg" alt="">
+  </div>
+  <div class="sky-overlay" aria-hidden="true"></div>
+  <div class="atmosphere" id="atmosphere" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <svg viewBox="0 0 64 48" fill="none" aria-hidden="true">
+          <path d="M58 38C45 38 30 33 17 20C9 12 5 6 4 4C11 6 19 10 27 15C20 11 13 9 7 9C15 14 23 20 31 24C21 20 13 18 7 20C15 24 24 28 34 30C26 28 19 28 13 31C23 36 39 40 58 38Z" fill="white"/>
+        </svg>
+        <span>Sky’s Call</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features" class="nav-link" data-i18n="navFeatures">Features</a>
+        <a href="#controls" class="nav-link" data-i18n="navControls">Controls</a>
+        <a href="#downloads" class="nav-link" data-i18n="navDownloads">Downloads</a>
+        <a href="#faq" class="nav-link" data-i18n="navFaq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" id="langEn">EN</button>
+          <button type="button" class="lang-btn" id="langTr">TR</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features" class="nav-link" data-i18n="navFeatures">Features</a>
+      <a href="#controls" class="nav-link" data-i18n="navControls">Controls</a>
+      <a href="#downloads" class="nav-link" data-i18n="navDownloads">Downloads</a>
+      <a href="#faq" class="nav-link" data-i18n="navFaq">FAQ</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="eyebrow">
+        <span class="pulse-dot"></span>
+        <span data-i18n="eyebrow">Singleplayer Windows Parkour Game</span>
+      </div>
+
+      <div class="title-wrap">
+        <svg class="wing-icon" viewBox="0 0 64 48" fill="none" aria-hidden="true">
+          <path d="M58 38C45 38 30 33 17 20C9 12 5 6 4 4C11 6 19 10 27 15C20 11 13 9 7 9C15 14 23 20 31 24C21 20 13 18 7 20C15 24 24 28 34 30C26 28 19 28 13 31C23 36 39 40 58 38Z" fill="white"/>
+        </svg>
+        <h1 class="game-title">Sky’s Call</h1>
+        <svg class="wing-icon right" viewBox="0 0 64 48" fill="none" aria-hidden="true">
+          <path d="M58 38C45 38 30 33 17 20C9 12 5 6 4 4C11 6 19 10 27 15C20 11 13 9 7 9C15 14 23 20 31 24C21 20 13 18 7 20C15 24 24 28 34 30C26 28 19 28 13 31C23 36 39 40 58 38Z" fill="white"/>
+        </svg>
+      </div>
+
+      <p class="hero-subtitle" data-i18n="heroSub">
+        Leap across sunlit floating islands, chain smooth jumps, and climb through the clouds. Lightweight, clean, and ready to launch straight from a single executable.
+      </p>
+
+      <div class="hero-cta-group">
+        <button type="button" class="glass-btn primary" id="heroDownloadBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span data-i18n="btnHeroDownload">Download (.exe)</span>
+        </button>
+
+        <a class="glass-btn" href="#features">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+          <span data-i18n="btnExplore">Explore the Game</span>
+        </a>
+      </div>
+
+      <div class="hero-meta">
+        <span class="meta-pill">Windows 8.1 / 10 / 11</span>
+        <span class="meta-pill" data-i18n="pillNoInstall">No Installer</span>
+        <span class="meta-pill" data-i18n="pillDirect">Direct .exe</span>
+      </div>
+
+      <a href="#features" class="scroll-cue" aria-label="Scroll down">
+        <span data-i18n="scrollLabel">Scroll</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- Features -->
+    <section class="section reveal" id="features">
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="featKicker">Highlights</span>
+        <h2 class="section-title" data-i18n="featTitle">Pure Sky Parkour</h2>
+        <p class="section-sub" data-i18n="featSub">
+          Built to stay clean, responsive, and fast — just open the game and start jumping.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card spotlight-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/>
+            </svg>
+          </div>
+          <h3 data-i18n="f1Title">Fluid Movement</h3>
+          <p data-i18n="f1Desc">Tight air control and satisfying jumps designed for clean momentum across floating platforms.</p>
+        </article>
+
+        <article class="feature-card spotlight-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
+          <h3 data-i18n="f2Title">Lightweight & Fast</h3>
+          <p data-i18n="f2Desc">Crafted in C++ with Raylib so it runs smoothly even on older Windows laptops.</p>
+        </article>
+
+        <article class="feature-card spotlight-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </div>
+          <h3 data-i18n="f3Title">Zero Setup</h3>
+          <p data-i18n="f3Desc">No launchers, no accounts, and no installer wizard. Download the file and jump right in.</p>
+        </article>
+
+        <article class="feature-card spotlight-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+            </svg>
+          </div>
+          <h3 data-i18n="f4Title">Bright Sky Atmosphere</h3>
+          <p data-i18n="f4Desc">Open blue skies, gentle drifting clouds, and a calm visual style that keeps focus on the path.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Controls -->
+    <section class="section reveal" id="controls">
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="ctrlKicker">Interactive Guide</span>
+        <h2 class="section-title" data-i18n="ctrlTitle">Simple Controls</h2>
+        <p class="section-sub" data-i18n="ctrlSub">
+          Click or tap any key below to see what it does inside Sky’s Call.
+        </p>
+      </div>
+
+      <div class="glass-panel controls-layout">
+        <div class="keyboard-grid" role="group" aria-label="Game controls">
+          <div class="key-row">
+            <button type="button" class="keycap active" data-ctrl="move">W</button>
+          </div>
+          <div class="key-row">
+            <button type="button" class="keycap" data-ctrl="move">A</button>
+            <button type="button" class="keycap" data-ctrl="move">S</button>
+            <button type="button" class="keycap" data-ctrl="move">D</button>
+          </div>
+          <div class="key-row">
+            <button type="button" class="keycap" data-ctrl="sprint">Shift</button>
+            <button type="button" class="keycap wide" data-ctrl="jump">Space</button>
+            <button type="button" class="keycap" data-ctrl="menu">ESC</button>
+          </div>
+          <div class="key-row">
+            <button type="button" class="keycap wide" data-ctrl="look" data-i18n="keyMouse">Mouse Look</button>
+          </div>
+        </div>
+
+        <div class="control-readout" id="controlReadout">
+          <span class="control-badge" id="ctrlBadge">W A S D</span>
+          <h3 id="ctrlName" data-i18n="ctrlMoveName">Move</h3>
+          <p id="ctrlDesc" data-i18n="ctrlMoveDesc">Walk and steer smoothly across floating islands and narrow ledges.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Downloads -->
+    <section class="section reveal" id="downloads">
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="dlKicker">Get the Game</span>
+        <h2 class="section-title" data-i18n="dlTitle">Direct Downloads</h2>
+        <p class="section-sub" data-i18n="dlSub">
+          Downloads are fetched straight from the download/ folder. If no .exe is placed there yet, an error message is shown.
+        </p>
+      </div>
+
+      <div class="glass-panel">
+        <div class="downloads-grid">
+          <article class="dl-card spotlight-card featured">
+            <div class="dl-card-top">
+              <span class="dl-tag" data-i18n="dlTagPrimary">Recommended</span>
+              <h3>Sky’s Call — Windows</h3>
+              <p data-i18n="dlPrimaryDesc">Checks for SkysCall.exe inside the download/ folder and starts downloading immediately.</p>
+            </div>
+            <button type="button" class="dl-btn" id="cardPrimaryBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span data-i18n="dlPrimaryCta">Download SkysCall.exe</span>
+            </button>
+          </article>
+
+          <article class="dl-card spotlight-card">
+            <div class="dl-card-top">
+              <span class="dl-tag" data-i18n="dlTagMirror">Alternative</span>
+              <h3 data-i18n="dlMirrorTitle">Backup Executable</h3>
+              <p data-i18n="dlMirrorDesc">Checks for oyun.exe inside the download/ folder and downloads it directly.</p>
+            </div>
+            <button type="button" class="dl-btn" id="cardMirrorBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span data-i18n="dlMirrorCta">Download oyun.exe</span>
+            </button>
+          </article>
+        </div>
+
+        <div class="dl-status" id="dlStatus" role="status" aria-live="polite"></div>
+
+        <div class="req-strip">
+          <div class="req-item">
+            <span class="req-label" data-i18n="reqOsLabel">System</span>
+            <span class="req-val">Windows 8.1 / 10 / 11</span>
+          </div>
+          <div class="req-item">
+            <span class="req-label" data-i18n="reqModeLabel">Mode</span>
+            <span class="req-val" data-i18n="reqModeVal">Singleplayer</span>
+          </div>
+          <div class="req-item">
+            <span class="req-label" data-i18n="reqFormatLabel">Format</span>
+            <span class="req-val" data-i18n="reqFormatVal">Portable .exe</span>
+          </div>
+          <div class="req-item">
+            <span class="req-label" data-i18n="reqHardwareLabel">Hardware</span>
+            <span class="req-val" data-i18n="reqHardwareVal">Low-end friendly</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section reveal" id="faq">
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="faqKicker">Help</span>
+        <h2 class="section-title" data-i18n="faqTitle">Quick Questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span data-i18n="q1">Windows shows a SmartScreen warning. Is that normal?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-a-wrap">
+            <p class="faq-a" data-i18n="a1">
+              Yes, independent unsigned executables can trigger Windows SmartScreen on first launch. Click <strong>More info</strong> and then <strong>Run anyway</strong> to open the game.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span data-i18n="q2">Do I need to install anything else?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-a-wrap">
+            <p class="faq-a" data-i18n="a2">
+              No. Download the <span class="code-inline">.exe</span> file, double-click it, and start playing right away.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span data-i18n="q3">Will it run on an older laptop?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-a-wrap">
+            <p class="faq-a" data-i18n="a3">
+              Yes. Sky’s Call is built with C++ and Raylib using lightweight graphics so it stays smooth on older Windows 8.1+ machines.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span><strong>Sky’s Call</strong> — <span data-i18n="footerTag">Simple Sky Parkour</span></span>
+    <div class="footer-links">
+      <button type="button" id="openCreditsBtn" data-i18n="btnCredits">Credits</button>
+      <button type="button" id="openSetupBtn" data-i18n="btnSetup">GitHub Pages Setup</button>
+      <a href="#top" data-i18n="backTop">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Credits Modal -->
+  <div class="modal-backdrop" id="creditsModal" role="dialog" aria-modal="true" aria-labelledby="creditsTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="creditsTitle" data-i18n="creditsHeading">Credits & Info</h2>
+        <button type="button" class="close-btn" data-close="creditsModal" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <p data-i18n="creditsText">
+          <strong>Sky’s Call</strong> is a lightweight singleplayer parkour game built with C++ and Raylib, crafted for crisp movement and relaxed sky-island vibes.
+        </p>
+        <div class="modal-note" data-i18n="creditsNote">
+          Platform: <strong>Windows 8.1 / 10 / 11</strong> · Direct portable executable.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GitHub Pages Setup Modal -->
+  <div class="modal-backdrop" id="setupModal" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="setupTitle" data-i18n="setupHeading">GitHub Pages Setup</h2>
+        <button type="button" class="close-btn" data-close="setupModal" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <ol class="modal-list">
+          <li data-i18n="setup1">Upload all files from this folder (<span class="code-inline">index.html</span>, <span class="code-inline">css/</span>, <span class="code-inline">js/</span>, <span class="code-inline">assets/</span>, <span class="code-inline">download/</span>) to your GitHub repo.</li>
+          <li data-i18n="setup2">Put your <span class="code-inline">SkysCall.exe</span> (or <span class="code-inline">oyun.exe</span>) inside the <span class="code-inline">download/</span> folder. The empty <span class="code-inline">keep.txt</span> keeps the folder on GitHub until you add it.</li>
+          <li data-i18n="setup3">Open <strong>Settings → Pages</strong>, pick branch <strong>main</strong>, and save.</li>
+        </ol>
+        <div class="modal-note" data-i18n="setupNote">
+          Tip: If you rename your file, update <span class="code-inline">DOWNLOAD_CONFIG</span> in <span class="code-inline">js/app.js</span>.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
